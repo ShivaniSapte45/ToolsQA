@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ToolsQASuite">
+  <test thread-count="5" name="TestRun">
+    <classes>
+      <class name="testCase.TextBoxTest"/>
+      <class name="testCase.CheckBoxTest"/>
+    </classes>
+  </test> <!-- TestRun -->
+</suite> <!-- ToolsQASuite -->
